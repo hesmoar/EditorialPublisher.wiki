@@ -14,3 +14,6 @@ A modular toolset for exporting and rendering editorial timelines in **DaVinci R
 ✅ Action selection via GUI for flexible process selection
 
 ---
+
+
+## 🚀 **Example Workflows**
